@@ -1,0 +1,13 @@
+{
+  "name": "Shatha Design System",
+  "plugins": [
+    {
+      "path": "shatha-design",
+      "id": "shatha-design",
+      "name": "Shatha Design System",
+      "version": "1.0.0",
+      "description": "مهارة توجيه فني وتصميم واجهات عربية أصيلة: أطروحة تصميم، أنظمة ألوان وخطوط RTL، شرائط وأقسام ومكونات وحركة، تنفيذ على أي مكدس، ونقد بصري يمنع شكل الذكاء الاصطناعي الرخيص.",
+      "icon": "icon.svg"
+    }
+  ]
+}
